@@ -1,0 +1,26 @@
+=== PRUEBA 1: RESUMEN GENERAL ===
+Comando: ./info-sistema.sh
+Resultado: Muestra informacion del sistema operativo,
+memoria y tiempo de inicio.
+Codigo de salida: 0
+
+=== PRUEBA 2: INFORMACION DEL USUARIO ===
+Comando: ./info-sistema.sh -u
+Resultado: Muestra usuario, identificacion e ID del grupo.
+Codigo de salida: 0
+
+=== PRUEBA 3: USO DE DISCO ===
+Comando: ./info-sistema.sh -d
+Resultado: Muestra las unidades C: y D: con su espacio
+total, utilizado y disponible.
+Codigo de salida: 0
+
+=== PRUEBA 4: AYUDA ===
+Comando: ./info-sistema.sh -h
+Resultado: Muestra la ayuda y las opciones disponibles.
+Codigo de salida: 2
+
+=== PRUEBA 5: OPCION INVALIDA ===
+Comando: ./info-sistema.sh -x
+Resultado: Muestra mensaje de error y la ayuda.
+Codigo de salida: 2
