@@ -1,0 +1,87 @@
+EXPLORACION DEL SISTEMA
+--------------------------------------------------
+
+=== /etc ===
+/etc guarda archivos de configuracion del sistema.
+total 127
+drwxr-xr-x 1 RYZEN 5 197121     0 May 12  2026 .
+drwxr-xr-x 1 RYZEN 5 197121     0 May 12  2026 ..
+-rw-r--r-- 1 RYZEN 5 197121  4351 Apr 20  2026 DIR_COLORS
+-rw-r--r-- 1 RYZEN 5 197121  2497 Apr 20  2026 bash.bashrc
+-rw-r--r-- 1 RYZEN 5 197121  1744 Apr 20  2026 docx2txt.config
+-rw-r--r-- 1 RYZEN 5 197121   272 Apr 20  2026 fstab
+-rw-r--r-- 1 RYZEN 5 197121   515 Apr 20  2026 gitattributes
+-rw-r--r-- 1 RYZEN 5 197121   401 May 12  2026 gitconfig
+-rw-r--r-- 1 RYZEN 5 197121   824 May  7  2026 hosts
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene comandos y programas ejecutables.
+total 93606
+drwxr-xr-x 1 RYZEN 5 197121       0 May 12  2026 .
+drwxr-xr-x 1 RYZEN 5 197121       0 May 12  2026 ..
+-rwxr-xr-x 1 RYZEN 5 197121   72418 Apr 20  2026 [.exe
+-rwxr-xr-x 1 RYZEN 5 197121    3075 Apr 20  2026 addgnupghome
+-rwxr-xr-x 1 RYZEN 5 197121    2217 Apr 20  2026 applygnupgdefaults
+-rwxr-xr-x 1 RYZEN 5 197121   35876 Apr 20  2026 arch.exe
+-rwxr-xr-x 1 RYZEN 5 197121     939 Apr 20  2026 astextplain
+-rwxr-xr-x 1 RYZEN 5 197121 1219175 Apr 20  2026 awk.exe
+-rwxr-xr-x 1 RYZEN 5 197121   55390 Apr 20  2026 b2sum.exe
+--------------------------------------------------
+
+=== /tmp ===
+/tmp almacena archivos temporales.
+total 2324521
+drwxr-xr-x 1 RYZEN 5 197121        0 Nov 27 21:19 .
+drwxr-xr-x 1 RYZEN 5 197121        0 Nov 27 18:36 ..
+-rw-r--r-- 1 RYZEN 5 197121       53 Sep 22 19:12 .ses
+-rw-r--r-- 1 RYZEN 5 197121      594 Nov 13 09:06 00ab3e56-d378-4797-8519-9c3b32bf6f47.json
+-rw-r--r-- 1 RYZEN 5 197121   393524 Nov 27 19:43 01-semana1-github.pdf
+-rw-r--r-- 1 RYZEN 5 197121      594 Oct  5 19:39 01496041-878e-4163-aad3-3c435e8dffec.json
+-rw-r--r-- 1 RYZEN 5 197121      593 Oct  6 19:33 0220133d-f00a-4ca4-a2a4-d9d84d8ec4a2.json
+-rw-r--r-- 1 RYZEN 5 197121      593 Oct 28 19:37 02317e5b-bb02-44f9-b847-53b2c684f203.json
+drwxr-xr-x 1 RYZEN 5 197121        0 Nov 27 21:00 056f3e24-0ac3-4c23-86d4-3c647b9ba140_INF2310-20261127T224902Z-1-001.zip.140
+--------------------------------------------------
+
+=== /proc ===
+/proc proporciona informacion sobre procesos y el sistema.
+total 4
+dr-xr-xr-x 11 RYZEN 5        197121 0 Nov 27 21:20 .
+drwxr-xr-x  1 RYZEN 5        197121 0 May 12  2026 ..
+dr-xr-xr-x  3 RYZEN 5        197121 0 Nov 27 19:50 2142
+dr-xr-xr-x  3 RYZEN 5        197121 0 Nov 27 19:50 2143
+dr-xr-xr-x  3 RYZEN 5        197121 0 Nov 27 21:20 2749
+dr-xr-xr-x  3 RYZEN 5        197121 0 Nov 27 21:20 2756
+dr-xr-xr-x  3 RYZEN 5        197121 0 Nov 27 21:20 2757
+-r--r--r--  1 RYZEN 5        197121 0 Nov 27 21:20 codesets
+-r--r--r--  1 RYZEN 5        197121 0 Nov 27 21:20 cpuinfo
+--------------------------------------------------
+
+=== /dev ===
+/dev contiene interfaces para dispositivos y recursos del sistema.
+total 4
+drwxr-xr-x 1 RYZEN 5 197121        0 May 12  2026 .
+drwxr-xr-x 1 RYZEN 5 197121        0 May 12  2026 ..
+crw-rw-rw- 1 RYZEN 5 197121  13, 254 Nov 30  2006 clipboard
+dr-xr-xr-x 1 RYZEN 5 197121        0 Nov 27 21:20 disk
+crw-rw-rw- 1 RYZEN 5 197121  14,   3 Nov 27 21:20 dsp
+lrwxrwxrwx 1 RYZEN 5 197121        0 Nov 27 21:20 fd -> /proc/self/fd
+crw-rw-rw- 1 RYZEN 5 197121   1,   7 Nov 27 21:20 full
+crw-rw-rw- 1 RYZEN 5 197121  14,   0 Nov 27 21:20 mixer
+drwxr-xr-x 1 RYZEN 5 197121        0 May 12  2026 mqueue
+--------------------------------------------------
+
+=== /usr ===
+/usr contiene programas, utilidades y archivos de soporte.
+total 144
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 .
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 ..
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 bin
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 etc
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 lib
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 libexec
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 share
+drwxr-xr-x 1 RYZEN 5 197121 0 May 12  2026 ssl
+--------------------------------------------------
+
+EXPLORACION FINALIZADA
