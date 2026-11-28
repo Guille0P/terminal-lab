@@ -7,6 +7,12 @@
 
 LOG="acceso.log"
 
+# Verificar que exista el archivo de registros
+if [ ! -f "$LOG" ]; then
+  echo "Error: no se encuentra el archivo $LOG" >&2
+  exit 1
+fi
+
 echo "=== Top 5 IP con mas peticiones ==="
 awk '{ print $1}' "$LOG" | sort | uniq -c | sort -nr | head -n 5
 
