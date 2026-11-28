@@ -1,39 +1,39 @@
 === Monitor de procesos ===
 Usuario: RYZEN 5
-Fecha: Sat Nov 28 19:08:49     2026
+Fecha: Sat Nov 28 19:16:39     2026
 
 === Procesos del usuario ordenados por CPU ===
 
    Id ProcessName                           CPU MemoriaMB
    -- -----------                           --- ---------
-12188 chrome                          1009,0625     420,6
- 6992 chrome                           262,3125       215
-14160 chrome                         200,546875      79,8
-15048 mintty                         157,546875      22,9
- 7768 explorer                       153,453125     235,6
-16336 msedgewebview2                  79,515625       103
- 3868 msedgewebview2                    55,9375     119,9
-15960 WhatsApp.Root                      34,625     178,2
-17952 chrome                          33,671875      53,1
-13020 YouCam10                         33,53125      43,4
- 4136 ctfmon                          26,484375      32,8
- 6184 XboxService                         24,75        15
- 6448 GameInputRawInputProxy          18,453125       5,1
-11684 bash                              16,9375      11,4
- 7820 svchost                          15,90625      40,8
-16428 HPSystemEventUtilityBackground    11,3125      51,4
-17360 Acrobat                         10,828125        73
-12504 TextInputHost                    10,78125      70,8
-15088 chrome                           10,65625      70,7
- 1828 AdobeCollabSync                  10,34375      34,6
+12188 chrome                         1020,09375     383,7
+ 6992 chrome                              266,5     207,7
+14160 chrome                           204,3125      74,3
+ 7768 explorer                       160,171875     292,2
+16336 msedgewebview2                   82,21875     105,6
+ 3868 msedgewebview2                  56,453125     124,1
+15960 WhatsApp.Root                      36,375     179,1
+13020 YouCam10                               36      42,3
+17952 chrome                            34,4375      53,1
+ 4136 ctfmon                          26,953125      32,9
+ 6184 XboxService                     25,265625      14,9
+ 6448 GameInputRawInputProxy                 19       5,2
+ 7820 svchost                           16,0625      40,1
+17360 Acrobat                          15,40625      71,7
+16428 HPSystemEventUtilityBackground  11,796875      51,3
+12504 TextInputHost                    10,96875      70,9
+15088 chrome                          10,671875      53,4
+ 1828 AdobeCollabSync                 10,546875        35
+ 7072 sihost                           9,859375      45,6
+15240 svchost                          8,328125      24,3
 
 
 
 === Proceso de mayor consumo ===
 
-   Id ProcessName       CPU
-   -- -----------       ---
-12188 chrome      1009,0625
+   Id ProcessName        CPU
+   -- -----------        ---
+12188 chrome      1020,09375
 
 
 
@@ -42,13 +42,13 @@ No disponible en Git Bash: Windows no expone los estados Linux R/S/D/T/Z.
 El conteo se realiza al ejecutar el script en Linux.
 
 === Proceso de prueba ===
-Proceso de prueba lanzado con PID=2423
+Proceso de prueba lanzado con PID=237
       PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
-     2423    2415    2415      17592  pty0      197609 19:08:53 /usr/bin/sleep
-[1]+  2423 Running                    sleep 60 &
+      237     229     229       2936  pty0      197609 19:16:43 /usr/bin/sleep
+[1]+   237 Running                    sleep 60 &
 
 === Terminación en dos etapas ===
-Enviando SIGTERM al proceso 2423...
+Enviando SIGTERM al proceso 237...
 Proceso finalizado correctamente con SIGTERM.
 
 Monitoreo completado.
