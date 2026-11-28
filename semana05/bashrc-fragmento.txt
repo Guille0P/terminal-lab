@@ -1,0 +1,11 @@
+# Carpeta personal de programas
+mkdir -p "$HOME/bin"
+
+# Agregar ~/bin al PATH si todavía no está
+if [[ ":$PATH:" != *":$HOME/bin:"* ]]; then
+    export PATH="$HOME/bin:$PATH"
+fi
+
+# Alias útiles
+alias ll='ls -lh'
+alias buscar='find . -name'
