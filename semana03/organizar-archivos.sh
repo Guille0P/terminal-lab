@@ -1,0 +1,22 @@
+#!/bin/bash
+# organizar-archivos.sh - Clasifica archivos por extension y aplica permisos
+# Autor: Estudiante
+# Fecha: 2026-11-27
+# Uso: bash organizar-archivos.sh
+# Descripcion: genera 50 archivos y los clasifica por extension.
+
+# Crear carpetas de trabajo y destino
+mkdir -p trabajo
+mkdir -p organized/scripts organized/documentos organized/imagenes
+mkdir -p organized/registros organized/otros
+
+# Generar 50 archivos (10 por extension)
+touch trabajo/archivo{1..10}.sh
+touch trabajo/doc{1..10}.txt
+touch trabajo/foto{1..10}.jpg
+touch trabajo/reg{1..10}.log
+touch trabajo/nota{1..10}.md
+
+# Mostrar cantidad de archivos generados
+echo -n "Archivos generados: "
+ls -1 trabajo | wc -l
