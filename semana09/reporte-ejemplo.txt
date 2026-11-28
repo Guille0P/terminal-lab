@@ -1,0 +1,54 @@
+=== Monitor de procesos ===
+Usuario: RYZEN 5
+Fecha: Sat Nov 28 19:08:49     2026
+
+=== Procesos del usuario ordenados por CPU ===
+
+   Id ProcessName                           CPU MemoriaMB
+   -- -----------                           --- ---------
+12188 chrome                          1009,0625     420,6
+ 6992 chrome                           262,3125       215
+14160 chrome                         200,546875      79,8
+15048 mintty                         157,546875      22,9
+ 7768 explorer                       153,453125     235,6
+16336 msedgewebview2                  79,515625       103
+ 3868 msedgewebview2                    55,9375     119,9
+15960 WhatsApp.Root                      34,625     178,2
+17952 chrome                          33,671875      53,1
+13020 YouCam10                         33,53125      43,4
+ 4136 ctfmon                          26,484375      32,8
+ 6184 XboxService                         24,75        15
+ 6448 GameInputRawInputProxy          18,453125       5,1
+11684 bash                              16,9375      11,4
+ 7820 svchost                          15,90625      40,8
+16428 HPSystemEventUtilityBackground    11,3125      51,4
+17360 Acrobat                         10,828125        73
+12504 TextInputHost                    10,78125      70,8
+15088 chrome                           10,65625      70,7
+ 1828 AdobeCollabSync                  10,34375      34,6
+
+
+
+=== Proceso de mayor consumo ===
+
+   Id ProcessName       CPU
+   -- -----------       ---
+12188 chrome      1009,0625
+
+
+
+=== Conteo por estado ===
+No disponible en Git Bash: Windows no expone los estados Linux R/S/D/T/Z.
+El conteo se realiza al ejecutar el script en Linux.
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=2423
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     2423    2415    2415      17592  pty0      197609 19:08:53 /usr/bin/sleep
+[1]+  2423 Running                    sleep 60 &
+
+=== Terminación en dos etapas ===
+Enviando SIGTERM al proceso 2423...
+Proceso finalizado correctamente con SIGTERM.
+
+Monitoreo completado.
