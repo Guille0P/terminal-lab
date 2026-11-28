@@ -1,0 +1,147 @@
+=== /etc ===
+Configuracion del sistema (equivalente Windows).
+
+Name        Length LastWriteTime
+----        ------ -------------
+hosts          824 7/5/2026 03:42:41
+lmhosts.sam   3683 1/4/2024 03:24:05
+networks       407 7/5/2026 03:42:41
+protocol      1358 7/5/2026 03:42:41
+services     17635 7/5/2026 03:42:41
+
+
+--------------------------------------------------
+
+=== /var ===
+Datos y archivos de programas.
+
+Name               Length LastWriteTime
+----               ------ -------------
+Adobe                     7/5/2026 12:45:35
+CLSK                      7/5/2026 15:44:30
+CyberLink                 27/5/2026 20:08:52
+FileOpen                  7/5/2026 17:09:57
+HP                        7/5/2026 04:15:18
+install_backup            7/5/2026 15:43:04
+install_clap              7/5/2026 15:43:04
+Microsoft                 25/11/2026 09:59:49
+Microsoft DevDiv          7/5/2026 18:20:08
+Microsoft OneDrive        8/5/2026 21:37:40
+
+
+--------------------------------------------------
+
+=== /home ===
+Directorios personales de usuarios.
+
+Name                                  Length LastWriteTime
+----                                  ------ -------------
+Public                                       11/6/2026 17:34:46
+RYZEN 5                                      28/11/2026 19:25:57
+RYZEN                                 12723  7/5/2026 18:36:45
+RYZEN_000_vcRuntimeMinimum_x64.log    296412 7/5/2026 18:36:40
+RYZEN_000_vcRuntimeMinimum_x86.log    281472 7/5/2026 18:36:08
+RYZEN_001_vcRuntimeAdditional_x64.log 261170 7/5/2026 18:36:44
+RYZEN_001_vcRuntimeAdditional_x86.log 267026 7/5/2026 18:36:12
+
+
+--------------------------------------------------
+
+=== /bin ===
+Programas y comandos esenciales.
+
+Name                Length LastWriteTime
+----                ------ -------------
+0409                       1/4/2024 04:06:34
+1033                       9/5/2026 01:30:18
+3082                       9/5/2026 01:30:18
+AccountHealthAssets        8/5/2026 20:45:53
+AdvancedInstallers         25/11/2026 10:00:14
+af-ZA                      14/8/2026 21:37:39
+am-ET                      14/8/2026 21:37:39
+AMD                        8/5/2026 20:52:21
+AppLocker                  9/5/2026 01:30:15
+appraiser                  25/11/2026 10:00:14
+
+
+--------------------------------------------------
+
+=== /tmp ===
+Archivos temporales.
+
+Name                                                                        Length L
+                                                                                   a
+                                                                                   s
+                                                                                   t
+                                                                                   W
+                                                                                   r
+                                                                                   i
+                                                                                   t
+                                                                                   e
+                                                                                   T
+                                                                                   i
+                                                                                   m
+                                                                                   e
+----                                                                        ------ -
+{0D96F6E8-DB66-4ED5-965B-CB5577BEB9EA}                                             2
+{6C34E10E-1BB2-4CC5-B9BB-7AFFED4A2EC8}                                             1
+{799E317B-9686-400D-8F4A-FF69001BE88E}                                             2
+{A7157DB2-2113-4A90-8A48-9909DB511C5B}                                             2
+0hdfizj1.hue                                                                       2
+0mc4kwyn.udy                                                                       2
+0spf1n2w.ld2                                                                       1
+0uqrfpts.pl2                                                                       1
+1f753c51-620f-4fc1-8f2b-8cec8d535c50_INF2310-20261127T224902Z-1-001.zip.c50        2
+1iiqebxz.d4j                                                                       1
+
+
+--------------------------------------------------
+
+=== /proc ===
+Informacion de procesos del sistema (equivalente Windows).
+
+ProcessName             Id   CPU
+-----------             --   ---
+Acrobat               9472  3,19
+Acrobat              17360 33,42
+AdobeCollabSync       1828 11,08
+AdobeCollabSync       7612  0,50
+AggregatorHost        6932      
+AppHelperCap          2752      
+ApplicationFrameHost 16468  0,52
+armsvc                4752      
+atieclxx              2512      
+atiesrxx              1928      
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Comandos relacionados con Item:
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
+Ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+5
+Exploracion completada.
